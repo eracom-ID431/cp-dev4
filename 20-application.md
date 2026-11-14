@@ -8,7 +8,7 @@ Réalisation de projets avec WordPress:
 
 - Sites pour portfolios GR450 et GR451
 - [Mise à jour site Eracom 2027](update-eracom.html)
-- Mise à jour du site [fontes.eracom.ch](https://fontes.eracom.ch/) : voir [Site Fontes](site-fontes.html)
+- [Mise à jour du site fontes.eracom.ch](site-fontes.html)
 - [Travail avec un nouveau CMS, Emdash](emdash.html)
 - [Le site des Archives du LAB](site-archives-lab.html)
 - Site Fondation Béatrice
