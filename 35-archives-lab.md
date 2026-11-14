@@ -35,7 +35,7 @@ Proposition : un site dédié qui présente les archives du LAB. Une sélection 
 - Définir comment la structure fonctionne dans le CMS avec les types de contenus et taxonomies.
 - Identifier des travaux à mettre en avant.
 
-Contenus à prendre en compte
+**Contenus à prendre en compte**
 
 - Année/Semestre du lab (actuellement: 6e année, LAB_13)
 - Dates
@@ -43,3 +43,6 @@ Contenus à prendre en compte
 - Identification des élèves
 - Identification des profs
 
+## Idées
+
+Prévoir d'y intégrer la vidéo de making-of du LAB en préparation.

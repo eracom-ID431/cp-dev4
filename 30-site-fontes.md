@@ -8,11 +8,13 @@ permalink: site-fontes.html
 
 Mise à jour du site [fontes.eracom.ch](https://fontes.eracom.ch/)
 
+![](img/site-fontes-eracom.avif)
+
 Archive du site à importer dans local: [Lien Onedrive](https://eduvaud-my.sharepoint.com/:f:/r/personal/pr51kln_eduvaud_ch/Documents/Divers/Archives%20Sites%20Local?d=wce53efe32f8348d5b54e03add7df0860&csf=1&web=1&e=tGVUctE)
 
 ## Problèmes à résoudre:
 
-### Rapidité du filtrage
+### 1) Rapidité du filtrage
 
 Problème technique: le filtrage des fontes repose sur une méthode disponible par Bricks, qui effectue une requête côté serveur. Cela cause une certaine lenteur de l'interface, c'est loin d'être immédiat.
 
@@ -34,7 +36,7 @@ Exemples d'utilitaires de filtrage Javascript:
 - [Shuffle.js](https://shuffle.js.org)
 - "I saw the Isotope filter by David DeSandro and I just had to write a rebuild using modern web standards." [code.usecue.com/filter/](https://code.usecue.com/filter/)
 
-### Permettre des affichages plus compacts
+### 2) Permettre des affichages plus compacts
 
 Proposer plusieurs options d'affichage des types (p.ex. en grille). Un bouton doit permettre de changer l'affichage. Exemples: filtrage dans le livre des polices, dans les médias de WordPress, dans un dossier de projets Figma.
 
@@ -44,6 +46,12 @@ Proposer plusieurs options d'affichage des types (p.ex. en grille). Un bouton do
 
 ![Figma](img/filtrage-figma.png)
 
-### Compléter les fontes manquantes
+### 3) Compléter les fontes manquantes
 
 Organiser des classes (p.ex. élèves LAB) pour introduire dans le site des fontes manquantes. Actuellement: 46 fontes publiées.
+
+## Ressources
+
+- [Maquette Figma originale](https://www.figma.com/design/0CHhba5vpD2feePEdVbGTu/typoth%C3%A8que?node-id=26-2&t=MP3V4aNeHKV60js9-1) du site, par Valentin, Zeno et Chaïli.
+- [Page Hall of Fame](https://www.imdaward.ch/project/digital-grave) du IMD Award 2026 (Prix d'Or catégorie Type on Screen).
+
