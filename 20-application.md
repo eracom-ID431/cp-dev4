@@ -7,12 +7,11 @@ permalink: application.html
 Réalisation de projets avec WordPress:
 
 - Sites pour portfolios GR450 et GR451
-- Mise à jour site Eracom 2027
+- [Mise à jour site Eracom 2027](update-eracom.html)
 - Mise à jour du site [fontes.eracom.ch](https://fontes.eracom.ch/) : voir [Site Fontes](site-fontes.html)
-- Site Fondation Béatrice
 - [Travail avec un nouveau CMS, Emdash](emdash.html)
-- Site Eracom / Refresh 2026-27
-- Le site des Archives du LAB (depuis 2020)
+- [Le site des Archives du LAB](site-archives-lab.html)
+- Site Fondation Béatrice
 
 Voir les projets attribués: [document Teams](https://eduvaud.sharepoint.com/:x:/r/sites/ERACOM_2526_ID431_Teams/Documents%20partages/Dev%20interface%204%20-%20CMS/Attribution%20Projets.xlsx?d=we44fa7547a454e1eac597624e8f7313a&csf=1&web=1&e=yVydYG)
 
