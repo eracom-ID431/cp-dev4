@@ -48,10 +48,17 @@ Proposer plusieurs options d'affichage des types (p.ex. en grille). Un bouton do
 
 ### 3) Compléter les fontes manquantes
 
-Organiser des classes (p.ex. élèves LAB) pour introduire dans le site des fontes manquantes. Actuellement: 46 fontes publiées.
+Organiser des classes (p.ex. élèves LAB) pour introduire dans le site des fontes manquantes. Actuellement: 46 fontes publiées (sur 133 dans la typothèque). Il y a 21 fontes manquantes qui ont un specimen, il faudrait les ajouter en prorité.
+
+- Lien de consultation: [document Contribuer des Fontes](https://eduvaud.sharepoint.com/:w:/s/ERACOM_ID_Teams/IQC8cdioTp9tTZQ1ZiMOBlWyAZm0pITgOehic-uxB6xgAvg?e=Xgg4aC).
+- Lien du [zip avec les modèles SVG](https://eduvaud.sharepoint.com/:u:/s/ERACOM_ID_Teams/IQAFZadGr4IHQa--GCDmA5SMAaiM8UGFDKFlg86a6NrEy6w?e=W6ibff).
+
+### 4) Améliorer la page des crédits
+
+Compléter la page des crédits.
 
 ## Ressources
 
 - [Maquette Figma originale](https://www.figma.com/design/0CHhba5vpD2feePEdVbGTu/typoth%C3%A8que?node-id=26-2&t=MP3V4aNeHKV60js9-1) du site, par Valentin, Zeno et Chaïli.
-- [Page Hall of Fame](https://www.imdaward.ch/project/digital-grave) du IMD Award 2026 (Prix d'Or catégorie Type on Screen).
+- [Page Hall of Fame](https://www.imdaward.ch/project/digital-grave) du IMD Award 2026 (Prix d'Or catégorie *Type on Screen*).
 
