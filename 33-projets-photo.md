@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Site Archives LAB
-permalink: site-archives-lab.html
+title: Projets Photo
+permalink: site-projets-photo.html
 ---
 
 Site regroupant des travaux photographiques 
