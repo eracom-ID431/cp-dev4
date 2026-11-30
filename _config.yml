@@ -2,6 +2,7 @@ remote_theme: coursweb/jk-theme
 title: CP-DEV 4 – ID431
 description: Cours développement d'interfaces 4.
 lang: fr-FR
+version: 1.30
 # markdown: GFM
 robots: noindex, nofollow
 # menu 
