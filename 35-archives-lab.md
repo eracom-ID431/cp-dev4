@@ -8,7 +8,7 @@ Proposition : un site dédié qui présente les archives du LAB. Une sélection 
 
 ## Quelques exemples
 
-- LAB01 - Court métrage : [https://vimeo.com/1135684207](https://vimeo.com/1135684207) (todo: récupérer version en meilleure résolution auprès de Benjamin Eggenberger, actuellement intervenant ES à l'Eracom, les lundi 11h-12h30 salle 312)
+- LAB01 - Court métrage : [https://vimeo.com/1135684207](https://vimeo.com/1135684207)
 - 2020: les portes ouvertes digitales de l'Eracom ([voir site](https://eracom-pedagogique.ch/PO20/))
 - 2021: Communication des portes ouvertes ([voir site](https://code.eracom-pedagogique.ch/portes-ouvertes-2021/))
 - LAB_04: Travail pour l'école de Montreux (Pâté Vaudois pour EPM, printemps 2022)
