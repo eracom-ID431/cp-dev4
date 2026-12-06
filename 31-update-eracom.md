@@ -36,13 +36,28 @@ On va donc:
 - Figma: [propositions de la classe ID451](https://www.figma.com/files/team/1675063428767103863/folder/645879784?fuid=291493996178881916) (automne 2026).
 - ID451: [Slides de présentation](https://www.figma.com/deck/ihUAtYWkFAOlJuBP4IEp7q).
 
-## À documenter 
+## Méthode
 
 - Quelle est la meilleure stratégie, avec un site Bricks, pour faire évoluer le modèle visuel?
 
-Réponse: [Global Import / Export](https://academy.bricksbuilder.io/builder/features/global-import-export/). . Il regroupe dans un seul fichier ZIP les données globales que vous choisissez et les fait passer d'un site à l'autre : thèmes de styles, classes globales, variables, palettes de couleurs, polices, composants, modèles et points de rupture. Quand vous exportez un composant ou un modèle, il garde les styles et les définitions de composants dont il dépend, sans obliger à transférer toutes les classes du site.
+Réponse: [Global Import / Export](https://academy.bricksbuilder.io/builder/features/global-import-export/), une fonctionnalité de bricks. Cet export regroupe dans un seul fichier ZIP les données globales que vous choisissez et les fait passer d'un site à l'autre : thèmes de styles, classes globales, variables, palettes de couleurs, polices, composants, modèles et points de rupture. Quand vous exportez un composant ou un modèle, il garde les styles et les définitions de composants dont il dépend, sans obliger à transférer toutes les classes du site.
 
 La règle à donner aux élèves dès le début : **tout changement visuel passe par une classe globale, une variable, un composant ou un modèle**. Les styles sur l'ID d'un élément sont interdits dans les pages de contenu.
+
+## À faire
+
+Décision sur la typo: la **Space Grotesk** est chouette pour les titres. Mais pour le corps de texte, peut-on trouver quelque chose de plus neutre?
+
+Sources: 
+
+- [New Google Fonts of 2026](https://www.figma.com/slides/HF09I8IrFFqWEHH5X2QPQA). 
+- [Google Fonts of 2024](https://ms-studio.net/notes/new-google-fonts-of-2024/)
+
+Peut-être : 
+
+- Mona Sans ? Hubot Sans ?
+- Cal Sans ?
+- Atkinson Hyperlegible Next ?
 
 ## Liens
 
