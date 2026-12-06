@@ -8,9 +8,9 @@ Le site de l'eracom a connu une refonte en 2025-2026.
 
 Plusieurs classes ont été impliquées: 
 
-- Wireframes, base visuelle: classe ID421 (Cindy, Maxime, Tatiana) (lien Figma).
-- Conception de maquettes pour les principales pages, selon la maquette: classe ID441.
-- Réalisation dans WordPress/Bricks sur la base des maquettes.
+- Wireframes, base visuelle: classe ID421 (Cindy, Maxime, Tatiana) (lien Figma), automne 2025-26.
+- Conception de maquettes pour les principales pages, selon la maquette: classe ID441, février-mars 2026.
+- Réalisation dans WordPress/Bricks sur la base des maquettes: classe ID341, mars à juin 2026.
 
 Il s'agit de la première refonte depuis 2017. Historique du site: 
 
@@ -21,7 +21,7 @@ Il s'agit de la première refonte depuis 2017. Historique du site:
 
 ## Objectif
 
-L'objectif est de continuer à faire évoluer ce site, et de ne pas le laisser immobile pendant plusieurs années, pour ensuite faire une refonte totale. 
+L'objectif est de continuer à faire évoluer ce site, et de ne pas le laisser immobile pendant plusieurs années, pour ensuite devoir faire une refonte totale. 
 
 Plutôt: effectuer chaque année une mise à jour pour l'améliorer, sans tout reprendre à zéro.
 
@@ -36,3 +36,14 @@ On va donc:
 - Figma: [propositions de la classe ID451](https://www.figma.com/files/team/1675063428767103863/folder/645879784?fuid=291493996178881916) (automne 2026).
 - ID451: [Slides de présentation](https://www.figma.com/deck/ihUAtYWkFAOlJuBP4IEp7q).
 
+## À documenter 
+
+- Quelle est la meilleure stratégie, avec un site Bricks, pour faire évoluer le modèle visuel?
+
+Réponse: [Global Import / Export](https://academy.bricksbuilder.io/builder/features/global-import-export/). . Il regroupe dans un seul fichier ZIP les données globales que vous choisissez et les fait passer d'un site à l'autre : thèmes de styles, classes globales, variables, palettes de couleurs, polices, composants, modèles et points de rupture. Quand vous exportez un composant ou un modèle, il garde les styles et les définitions de composants dont il dépend, sans obliger à transférer toutes les classes du site.
+
+La règle à donner aux élèves dès le début : **tout changement visuel passe par une classe globale, une variable, un composant ou un modèle**. Les styles sur l'ID d'un élément sont interdits dans les pages de contenu.
+
+## Liens
+
+Adresse temporaire en développement: [https://eracom-pedagogique.ch/ID/wp/28/](https://eracom-pedagogique.ch/ID/wp/28/)

@@ -4,7 +4,11 @@ title: Projets Photo
 permalink: site-projets-photo.html
 ---
 
-Site regroupant des travaux photographiques 
+Site regroupant des travaux photographiques.
+
+Voir le site: 
+
+[https://eracom-pedagogique.ch/ID/wp/27/](https://eracom-pedagogique.ch/ID/wp/27/)
 
 ## Dossier de dépôt pour travaux photo
 
@@ -14,8 +18,8 @@ Site regroupant des travaux photographiques
 
 ## Tâches
 
-- Veiller que la grille de photos de la page d'accueil soit générée dynamiquement.
+- Veiller que la grille de photos de la page d'accueil soit générée dynamiquement. Quand de nouvelles photos sont ajoutées, on veut les voir apparaître automatiquement.
 - Veiller que les filtres soient connectés dynamiquement aux taxonomies du type de contenus "photos" (enseignant-es, thèmes)
-- Pour le moment "dates" et "classes" ne sont pas des taxonomies - il faut donc créer ces deux taxonomies, ce sera plus fiable pour filtrer que des champs de texte.
+- Pour le moment "dates" et "classes" ne sont pas des taxonomies - il faut donc créer ces deux taxonomies. Ce sera plus fiable pour filtrer les photos, qu'avec des champs de texte ACF.
 - Décider si on veut créer la page d'accueil avec Bricks, ou si on fait un modèle de page spécial créé par le code.
 - Décider si c'est utile d'avoir le thème Bricks, ou si on préfère un thème entièrement custom.
